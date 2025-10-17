@@ -1,0 +1,1 @@
+* idx(tesseract_os2-64_cam-front_os1-128_cam-lrr)=00190_00185_00550_00184_00549, timestamp=1644799696.586139255
